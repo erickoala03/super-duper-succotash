@@ -1,0 +1,9 @@
+BasedOnStyle: LLVM
+ColumnLimit: 110
+IndentWidth: 4
+SortIncludes: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortCaseLabelsOnASingleLine: true
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 2
